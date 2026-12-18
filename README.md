@@ -9,7 +9,7 @@ Il automatise les jets à seuil, le combat, l'encaissement, les soins, les pours
 **Foundry VTT** : écran de configuration → *Systèmes de jeu* → *Installer un système* → coller ce manifeste en bas de la fenêtre :
 
 ```
-https://github.com/Crashbacker/cops-v3-releases/releases/latest/download/system.json
+https://github.com/Crashbacker/foundry-cops/releases/latest/download/system.json
 ```
 
 **The Forge** : même procédure, depuis l'écran de configuration de Foundry ouvert par The Forge (*Game Configuration*).
