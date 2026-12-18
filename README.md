@@ -14,7 +14,7 @@ https://github.com/Crashbacker/cops-v3-releases/releases/latest/download/system.
 
 **The Forge** : même procédure, depuis l'écran de configuration de Foundry ouvert par The Forge (*Game Configuration*).
 
-Les mises à jour arrivent ensuite par le bouton *Mettre à jour* de Foundry. Le système n'a besoin d'aucun module : ses icônes sont celles fournies avec Foundry.
+Les mises à jour arrivent ensuite par le bouton *Mettre à jour* de Foundry. Le système n'a besoin d'aucun module : ses icônes sont incluses.
 
 ## Premiers pas
 
@@ -57,6 +57,6 @@ Ouvrez une *issue* sur ce dépôt en indiquant la version du système (*Paramèt
 
 - Version 2 : **Crashbacker**.
 - Version 1 : **SokK** (dépôt `SebsokK/cops-v3`, plus maintenu), dont cette version est une refonte.
-- Icônes : celles de Foundry VTT, et des pictogrammes dessinés pour ce système (armes à feu, véhicules).
+- Icônes : [game-icons.net](https://game-icons.net), licence [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), par Lorc, Delapouite, Skoll, Sbed, John Colburn, Andy Meneely, Lucas et DarkZaitzev. Le détail par icône est dans `icons/CREDITS.md`.
 
 C.O.P.S. est une marque de ses ayants droit. Ce système est un projet de fans, gratuit et sans lien avec eux.
