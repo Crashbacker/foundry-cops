@@ -35,7 +35,7 @@ Les actions d'un joueur sur un personnage qu'il ne possède pas (dégâts inflig
 | Combat à distance | Attitude et initiative déclarées, portées, coup par coup, rafales (une ou plusieurs cibles), tir de couverture, localisation, protections par zone, dommages, balles perdues, tir dans une mêlée, visée |
 | Contact | Jets d'opposition, attitudes, surnombre, coups, projection, immobilisation, armes de contact |
 | Encaissement et santé | Tient / secoué / hors de combat, jets de récupération, inconscience, stabilisation, premiers soins, guérison |
-| Poursuites | Fenêtre de suivi pour le MJ : dés blancs et noirs, annonces, distance, résolution des tours, crash tests. Les **conducteurs** annoncent et lancent depuis leur fiche ; les **passagers** tirent avec la difficulté de poursuite |
+| Poursuites | Fenêtre de suivi pour le MJ : dés blancs et noirs, annonces, distance, résolution des tours, crash tests. Annonces guidées (qui a la main, qui annonce en premier, ±1). Les **conducteurs** annoncent et lancent depuis leur fiche ; les **passagers** tirent avec la difficulté de poursuite |
 | Véhicules | Structure, blindage, table d'impact, dégâts qui gênent la conduite |
 | Interrogatoires | Évaluation psychologique, attitudes de l'interrogateur, résistance du suspect qui monte, éléments nouveaux |
 | Progression | Coûts en XP, achat des stages avec vérification des prérequis |
