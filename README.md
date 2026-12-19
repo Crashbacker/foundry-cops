@@ -45,9 +45,9 @@ Quand les règles se contredisent, le livre de règles fait foi, puis le supplé
 
 ## Mise à jour d'un monde
 
-À la première ouverture après une mise à jour, le MJ voit une migration se faire seule (anciens types d'objets, icônes remplacées, mondes de la version 1). **Faites une sauvegarde du monde avant de mettre à jour.**
+À la première ouverture après une mise à jour, le MJ voit une migration se faire seule (icônes, anciennes données). **Faites une sauvegarde du monde avant de mettre à jour.**
 
-Depuis la version 2.0.13, les tokens, portraits et cartes de la version 1 ne sont plus fournis : remplacez-les par vos propres images si votre monde les utilisait.
+Versions antérieures à la 2.1.0 : le système s'appelait `cops-v3`. C'est désormais un autre système pour Foundry (`foundry-cops`) : installez-le comme un nouveau système, créez vos mondes avec lui, et désinstallez l'ancien.
 
 ## Signaler un problème
 
