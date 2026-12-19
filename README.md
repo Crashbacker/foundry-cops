@@ -49,6 +49,11 @@ Quand les règles se contredisent, le livre de règles fait foi, puis le supplé
 
 Versions antérieures à la 2.1.0 : le système s'appelait `cops-v3`. C'est désormais un autre système pour Foundry (`foundry-cops`) : installez-le comme un nouveau système, créez vos mondes avec lui, et désinstallez l'ancien.
 
+## Communauté
+
+- Le site **[cops.ludicrpg.com](https://cops.ludicrpg.com/)** : ressources de la communauté pour C.O.P.S., dont l'atlas interactif de Los Angeles.
+- Le **[Discord de la communauté C.O.P.S.](https://discord.gg/xyBXnHcTgw)** : pour échanger avec d'autres meneurs et joueurs, poser une question ou partager vos parties.
+
 ## Signaler un problème
 
 Ouvrez une *issue* sur ce dépôt en indiquant la version du système (*Paramètres* → *Informations*), celle de Foundry, et ce qui s'est passé. Une capture de la console (F12) aide beaucoup.
@@ -57,6 +62,7 @@ Ouvrez une *issue* sur ce dépôt en indiquant la version du système (*Paramèt
 
 - Version 2 : **Crashbacker**.
 - Version 1 : **SokK** (dépôt `SebsokK/cops-v3`, plus maintenu), dont cette version est une refonte.
+- Merci à la communauté C.O.P.S. : le site [cops.ludicrpg.com](https://cops.ludicrpg.com/) et le [Discord](https://discord.gg/xyBXnHcTgw).
 - Icônes : [game-icons.net](https://game-icons.net), licence [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), par Lorc, Delapouite, Skoll, Sbed, John Colburn, Andy Meneely, Lucas et DarkZaitzev. Le détail par icône est dans `icons/CREDITS.md`.
 
 C.O.P.S. est une marque de ses ayants droit. Ce système est un projet de fans, gratuit et sans lien avec eux.
