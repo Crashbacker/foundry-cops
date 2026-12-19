@@ -41,6 +41,7 @@ Les actions d'un joueur sur un personnage qu'il ne possède pas (dégâts inflig
 | Progression | Coûts en XP, achat des stages avec vérification des prérequis |
 | PNJ | Valeurs relatives, génération, styles (dont une dizaine aux effets automatiques) |
 
+Quand les règles se contredisent, le livre de règles fait foi, puis le supplément 10-99.
 
 ## Mise à jour d'un monde
 
